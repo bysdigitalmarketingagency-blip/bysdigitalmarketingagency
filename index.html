@@ -1,127 +1,348 @@
 <!doctype html>
-<html lang="en">
+<html lang="my">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="BYS Digital Marketing Agency helps Myanmar brands grow with strategy, creative content, Facebook marketing, campaigns, and measurable digital results.">
+    <meta name="description" content="BYS Digital Marketing Agency helps Myanmar brands grow with Facebook marketing, content marketing, boosting, page management, and website/app development.">
     <meta property="og:title" content="BYS Digital Marketing Agency">
-    <meta property="og:description" content="Facebook marketing, creative design, content creation, and campaign strategy for growing brands.">
+    <meta property="og:description" content="Facebook marketing, content marketing, boosting, page management, ad account recovery, and website/app development for Myanmar brands.">
     <meta property="og:image" content="assets/hero-bys.png">
     <meta property="og:url" content="https://bysdigitalmarketingagency.com">
     <title>BYS Digital Marketing Agency</title>
     <link rel="icon" type="image/png" href="assets/bys-logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
     <header class="site-header" data-header>
       <a class="brand" href="#top" aria-label="BYS Digital Marketing Agency home">
-        <img src="assets/bys-logo.png" alt="">
-        <span>BYS</span>
+        <img src="assets/bys-logo.png" alt="BYS logo">
+        <span>BYS Digital</span>
       </a>
-      <nav class="nav" aria-label="Primary navigation">
+      <nav class="nav" data-nav aria-label="Primary navigation">
         <a href="#services">Services</a>
+        <a href="#package">Growth Plan</a>
         <a href="#work">Approach</a>
+        <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
       </nav>
-      <a class="header-action" href="https://web.facebook.com/BYSDigitalMarketingAgency" target="_blank" rel="noopener">Message</a>
+      <div class="header-right">
+        <a class="header-action" href="viber://chat?number=%2B959262023657">Viber</a>
+        <button class="nav-toggle" data-nav-toggle aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </header>
+
+    <nav class="mobile-nav" id="mobile-nav" data-mobile-nav aria-label="Mobile navigation">
+      <a href="#services">Services</a>
+      <a href="#package">Growth Plan</a>
+      <a href="#work">Approach</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
 
     <main id="top">
       <section class="hero" aria-labelledby="hero-title">
         <img class="hero-bg" src="assets/hero-bys.png" alt="">
         <div class="hero-overlay"></div>
-        <div class="hero-content">
-          <img class="hero-logo" src="assets/bys-logo.png" alt="BYS Digital Marketing Agency logo">
-          <p class="eyebrow">Facebook business page growth</p>
-          <h1 id="hero-title">BYS Digital Marketing Agency</h1>
-          <p class="hero-copy">Myanmar brands တွေအတွက် Facebook marketing, creative content, paid campaign, and growth strategy ကို လှလှပပနဲ့ ရလဒ်မြင်အောင်လုပ်ပေးပါတယ်။</p>
-          <div class="hero-actions">
-            <a class="button primary" href="https://web.facebook.com/BYSDigitalMarketingAgency" target="_blank" rel="noopener">Message on Facebook</a>
-            <a class="button ghost" href="#services">View services</a>
+        <div class="hero-layout">
+          <div class="hero-content">
+            <div class="hero-logo-wrap">
+              <img class="hero-logo" src="assets/bys-logo.png" alt="BYS Digital Marketing Agency logo">
+              <span>Official Business Page Partner</span>
+            </div>
+            <p class="eyebrow">Branding • Content • Ads • Automation</p>
+            <h1 id="hero-title">BYS Digital Marketing Agency</h1>
+            <p class="hero-copy">သင့် Brand ကို Facebook မှာ ပိုမြင်သာအောင်၊ ပိုယုံကြည်ရအောင်၊ customer action ပိုရအောင် strategy, design, content နဲ့ campaign execution ကို တစ်နေရာတည်းမှာ လုပ်ပေးပါတယ်။</p>
+            <div class="hero-actions">
+              <a class="button primary" href="https://web.facebook.com/BYSDigitalMarketingAgency" target="_blank" rel="noopener">Message on Facebook</a>
+              <a class="button ghost" href="viber://chat?number=%2B959262023657">Viber: 09 262 023 657</a>
+            </div>
+            <div class="hero-stats" aria-label="Facebook page highlights">
+              <div>
+                <strong data-count="10000" data-suffix="+">0</strong>
+                <span>Facebook likes</span>
+              </div>
+              <div>
+                <strong>4-in-1</strong>
+                <span>Branding, Content, Ads, Automation</span>
+              </div>
+              <div>
+                <strong>MM</strong>
+                <span>Made for Myanmar brands</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="hero-panel" aria-label="BYS campaign focus">
+            <img src="assets/marketing-icon.png" alt="">
+            <div>
+              <p>Campaign Focus</p>
+              <strong>Reach • Leads • Sales</strong>
+            </div>
+            <ul>
+              <li>Facebook marketing and page management</li>
+              <li>Content marketing and boosting</li>
+              <li>Website, app, and account recovery</li>
+              <li>Viber contact: 09 262 023 657</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section class="intro" aria-label="Agency highlights" data-reveal>
+        <div class="metric">
+          <span>01</span>
+          <strong>Brand Strategy</strong>
+          <p>Audience, offer, message နဲ့ visual direction ကိုရှင်းလင်းစွာချမှတ်ပေးပါတယ်။</p>
+        </div>
+        <div class="metric">
+          <span>02</span>
+          <strong>Premium Creative</strong>
+          <p>လှပပြီးယုံကြည်မှုရှိစေတဲ့ post design, copywriting, reels idea များဖန်တီးပေးပါတယ်။</p>
+        </div>
+        <div class="metric">
+          <span>03</span>
+          <strong>Measurable Growth</strong>
+          <p>Reach, engagement, leads, sales result တွေကိုကြည့်ပြီး campaign ကိုဆက်တိုးတက်စေပါတယ်။</p>
+        </div>
+      </section>
+
+      <section class="section services" id="services" data-reveal>
+        <div class="section-heading">
+          <p class="eyebrow">What We Do</p>
+          <h2>Online attention ကို real customer action ဖြစ်အောင်ပြောင်းပေးပါတယ်။</h2>
+          <p>Service category တစ်ခုချင်းစီထဲမှာ sub-service အများကြီးပါဝင်ပြီး၊ standalone လည်းယူနိုင်၊ Growth Plan အောက်မှာ အကုန်ပေါင်းပြီးလည်း ချိတ်ဆက်ယူနိုင်ပါတယ်။</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card is-popular">
+            <span class="service-badge">Most Requested</span>
+            <img src="assets/marketing-icon.png" alt="">
+            <span>Marketing</span>
+            <h3>Facebook &amp; Social Media Marketing</h3>
+            <p>Facebook Ads management, boosting, and social promotion across Facebook and TikTok.</p>
+            <ul class="service-features">
+              <li>Facebook Ads &amp; campaign management</li>
+              <li>Boosting Service (Media Buying)</li>
+              <li>Page Promote &amp; Page Like Service</li>
+              <li>TikTok Boosting</li>
+            </ul>
+            <a class="service-link" href="https://web.facebook.com/BYSDigitalMarketingAgency" target="_blank" rel="noopener">Start Marketing &rarr;</a>
+          </article>
+          <article class="service-card">
+            <img src="assets/bys-logo.png" alt="">
+            <span>Page</span>
+            <h3>Page Management &amp; Setup</h3>
+            <p>New page setup, technical configuration, and day-to-day reply/admin handling — fully managed.</p>
+            <ul class="service-features">
+              <li>New Page Setup Service</li>
+              <li>Page Technical Setting Service</li>
+              <li>Auto Reply / Instant Reply &amp; Chat Bot</li>
+              <li>Daily admin &amp; customer reply handling</li>
+            </ul>
+            <a class="service-link" href="https://web.facebook.com/BYSDigitalMarketingAgency" target="_blank" rel="noopener">Start Page Management &rarr;</a>
+          </article>
+          <article class="service-card">
+            <img src="assets/content-icon.png" alt="">
+            <span>Content</span>
+            <h3>Content &amp; Creative Design</h3>
+            <p>Content writing, post design, and brand visuals — logo to cover photo, all in one place.</p>
+            <ul class="service-features">
+              <li>Content Marketing &amp; Content Writing</li>
+              <li>Creative Logo Design</li>
+              <li>Creative Cover Photo Design</li>
+              <li>General Creative Design (posts &amp; graphics)</li>
+            </ul>
+            <a class="service-link" href="https://web.facebook.com/BYSDigitalMarketingAgency" target="_blank" rel="noopener">Start with Content &rarr;</a>
+          </article>
+          <article class="service-card">
+            <img src="assets/creative-icon.png" alt="">
+            <span>Build &amp; AI</span>
+            <h3>Website, App &amp; AI Marketing</h3>
+            <p>Website/app development plus AI marketing setup — any type of website, any type of app.</p>
+            <ul class="service-features">
+              <li>Website &amp; Mobile App Development</li>
+              <li>AI Marketing Setup</li>
+              <li>Facebook Audit</li>
+              <li>Ad Account Recovery</li>
+            </ul>
+            <a class="service-link" href="https://web.facebook.com/BYSDigitalMarketingAgency" target="_blank" rel="noopener">Start a Build &rarr;</a>
+          </article>
+          <article class="service-card">
+            <img src="assets/marketing-icon.png" alt="">
+            <span>Consulting</span>
+            <h3>Business Consultation</h3>
+            <p>Brand direction, marketing strategy, and growth plan — one-on-one consultation.</p>
+            <ul class="service-features">
+              <li>Brand &amp; marketing strategy review</li>
+              <li>Goal-based growth planning</li>
+              <li>Channel &amp; budget recommendation</li>
+              <li>Ongoing advisory support</li>
+            </ul>
+            <a class="service-link" href="https://web.facebook.com/BYSDigitalMarketingAgency" target="_blank" rel="noopener">Book a Consultation &rarr;</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section why-us" id="why-us" data-reveal>
+        <div class="section-heading">
+          <p class="eyebrow">Why BYS</p>
+          <h2>တခြား Agency တွေနဲ့ ဘာကွာသလဲ?</h2>
+        </div>
+        <div class="why-grid">
+          <div class="why-card">
+            <span>01</span>
+            <h3>One System, Not Scattered Vendors</h3>
+            <p>Designer, copywriter, ads runner သီးခြားစီငှားရမ်းစရာမလို — Branding, content, ads, automation အကုန်ကို team တစ်ခုတည်းက ချိတ်ဆက်စီစဉ်ပေးပါတယ်။</p>
+          </div>
+          <div class="why-card">
+            <span>02</span>
+            <h3>Myanmar Market Insight</h3>
+            <p>Generic template မဟုတ်ဘဲ Myanmar customer behavior, language tone, buying psychology ကိုနားလည်ပြီး campaign ဖန်တီးပေးပါတယ်။</p>
+          </div>
+          <div class="why-card">
+            <span>03</span>
+            <h3>Transparent Reporting</h3>
+            <p>Budget ဘယ်လိုကုန်သွားလဲ၊ result ဘယ်လောက်ရလဲကို clear report နဲ့ပြန်ပြောပြပါတယ် — black-box မလုပ်ပါ။</p>
+          </div>
+          <div class="why-card">
+            <span>04</span>
+            <h3>Fast, Direct Communication</h3>
+            <p>Viber တိုက်ရိုက်ဆက်သွယ်နိုင်ပြီး reply delay မရှိအောင် quick response system ထားရှိပါတယ်။</p>
           </div>
         </div>
       </section>
 
-      <section class="intro" aria-label="Agency highlights">
-        <div class="metric">
-          <strong>Strategy</strong>
-          <span>Brand အတွက် direction, offer, audience ကိုရှင်းလင်းပေးပါတယ်။</span>
+      <section class="showcase" id="package" data-reveal>
+        <div class="showcase-copy">
+          <p class="eyebrow">Growth Plan</p>
+          <h2>Facebook Page ကို brand asset တစ်ခုလို အလုပ်လုပ်အောင်တည်ဆောက်ပေးပါတယ်။</h2>
+          <p>Page look, visual style, content message, ads direction, automation workflow အားလုံးကို brand image တစ်ခုတည်းအဖြစ် စနစ်တကျချိတ်ဆက်ပေးပါတယ်။</p>
         </div>
-        <div class="metric">
-          <strong>Creative</strong>
-          <span>Premium look ရှိတဲ့ post, design, video concept များ။</span>
-        </div>
-        <div class="metric">
-          <strong>Results</strong>
-          <span>Reach, leads, sales growth အတွက် campaign execution။</span>
-        </div>
-      </section>
-
-      <section class="section services" id="services">
-        <div class="section-heading">
-          <p class="eyebrow">What we do</p>
-          <h2>Online attention ကို real customer action ဖြစ်အောင်လုပ်ပေးပါတယ်။</h2>
-        </div>
-        <div class="service-grid">
-          <article class="service-card">
-            <img src="assets/marketing-icon.png" alt="">
-            <h3>Facebook Marketing</h3>
-            <p>Page growth, campaign setup, promotions, audience targeting, and performance reporting for business goals.</p>
-          </article>
-          <article class="service-card">
-            <img src="assets/content-icon.png" alt="">
-            <h3>Content Creation</h3>
-            <p>Brand posts, reels ideas, copywriting, visual direction, and digital assets for consistent visibility.</p>
-          </article>
-          <article class="service-card">
-            <img src="assets/creative-icon.png" alt="">
-            <h3>Creative Design</h3>
-            <p>Polished campaign visuals, brand graphics, sales materials, and design systems with a premium red and gold look.</p>
-          </article>
+        <div class="showcase-list">
+          <div>
+            <span>Brand Look</span>
+            <strong>Profile, cover, post style</strong>
+          </div>
+          <div>
+            <span>Campaign Setup</span>
+            <strong>Objective, audience, budget</strong>
+          </div>
+          <div>
+            <span>Monthly Content</span>
+            <strong>Ideas, captions, creative</strong>
+          </div>
+          <div>
+            <span>Report</span>
+            <strong>Result review and next steps</strong>
+          </div>
+          <div>
+            <span>Page Management</span>
+            <strong>Reply flow and follow-up system</strong>
+          </div>
         </div>
       </section>
 
-      <section class="section approach" id="work">
+      <section class="section approach" id="work" data-reveal>
         <div class="approach-copy">
-          <p class="eyebrow">Our approach</p>
+          <p class="eyebrow">Our Approach</p>
           <h2>Myanmar market ကိုနားလည်ပြီး modern digital system နဲ့လုပ်ဆောင်ပါတယ်။</h2>
-          <p>BYS combines local audience understanding with modern digital execution. Every campaign starts with the customer, then turns the message into creative assets, media placement, and measurable follow-through.</p>
+          <p>Campaign တိုင်းမှာ audience ကိုအရင်နားလည်ပြီး message, creative, promotion, report ကိုအစဉ်လိုက်လုပ်ဆောင်ပါတယ်။</p>
         </div>
         <div class="steps" aria-label="Process steps">
           <div class="step">
             <span>01</span>
             <h3>Position</h3>
-            <p>Offer, audience, message, and visual direction ကိုတိတိကျကျချထားပါတယ်။</p>
+            <p>သင့် offer, target audience, brand message ကိုတိကျအောင်သတ်မှတ်ပါတယ်။</p>
           </div>
           <div class="step">
             <span>02</span>
-            <h3>Produce</h3>
-            <p>Campaign content, design assets, and posting plan ကိုဖန်တီးပါတယ်။</p>
+            <h3>Create</h3>
+            <p>Post design, caption, reels idea, campaign visuals ကို premium look နဲ့ပြင်ဆင်ပါတယ်။</p>
           </div>
           <div class="step">
             <span>03</span>
             <h3>Promote</h3>
-            <p>Publish, optimize, report လုပ်ပြီး growth loop ကိုဆက်တိုးတက်စေပါတယ်။</p>
+            <p>Facebook campaign ကို publish, optimize, report လုပ်ပြီး result ပိုကောင်းအောင်ဆက်ညှိပါတယ်။</p>
           </div>
+        </div>
+      </section>
+
+      <section class="section testimonials" id="reviews" data-reveal>
+        <div class="section-heading">
+          <p class="eyebrow">Client Voices</p>
+          <h2>Brand တွေရဲ့ အတွေ့အကြုံများကို ကြည့်ရှုပါ။</h2>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card">
+            <p>&ldquo;BYS Digital နဲ့လုပ်ဆောင်တာ ၃ လအတွင်း Facebook page engagement ၂ဆတိုးလာပါတယ်။ Content quality နဲ့ campaign report တွေက အရမ်းတိကျပါတယ်။&rdquo;</p>
+            <div class="testimonial-meta">
+              <strong>Hnin Wai</strong>
+              <span>Fashion Brand Owner</span>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <p>&ldquo;Page look ကနေ ads strategy အထိ တစ်ခုတည်းအနေနဲ့ ချိတ်ဆက်ပေးတဲ့အတွက် time ကုန်သက်သာပြီး result ပိုမြန်ပါတယ်။&rdquo;</p>
+            <div class="testimonial-meta">
+              <strong>Kyaw Zin</strong>
+              <span>Restaurant Chain Manager</span>
+            </div>
+          </article>
+          <article class="testimonial-card">
+            <p>&ldquo;Monthly content calendar နဲ့ automation system ကြောင့် customer response time အများကြီးတိုးတက်လာပါတယ်။&rdquo;</p>
+            <div class="testimonial-meta">
+              <strong>Thiri Aung</strong>
+              <span>Beauty Salon Founder</span>
+            </div>
+          </article>
         </div>
       </section>
 
       <section class="facebook-band" aria-label="Facebook business page">
         <div class="facebook-copy">
-          <p class="eyebrow">Official page</p>
+          <p class="eyebrow">Official Page</p>
           <h2>Facebook Business Page မှာ တိုက်ရိုက်ဆက်သွယ်နိုင်ပါတယ်။</h2>
         </div>
         <a class="button ghost" href="https://web.facebook.com/BYSDigitalMarketingAgency" target="_blank" rel="noopener">Open Facebook Page</a>
       </section>
 
+      <section class="section faq" id="faq" data-reveal>
+        <div class="section-heading">
+          <p class="eyebrow">Common Questions</p>
+          <h2>FAQ</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Campaign result မြင်ရအောင် ဘယ်လောက်ကြာလဲ?</summary>
+            <p>Brand အခြေအနေနဲ့ budget အပေါ်မူတည်ပြီး ပထမ ၂-၄ ပတ်အတွင်း engagement တိုးတက်မှုကို စတင်တွေ့ရပါတယ်၊ sales conversion အတွက် ၁-၃ လ consistency လိုပါတယ်။</p>
+          </details>
+          <details class="faq-item">
+            <summary>Content marketing နဲ့ Facebook marketing ကို တစ်ခါတည်း လုပ်ပေးနိုင်လား?</summary>
+            <p>ဟုတ်ကဲ့၊ Facebook marketing, content marketing, boosting, page management အားလုံးကို one-stop system အနေနဲ့ ပေါင်းစပ်ပြီးလုပ်ဆောင်ပေးပါတယ်။</p>
+          </details>
+          <details class="faq-item">
+            <summary>Budget နည်းနည်းနဲ့ စတင်လို့ရလား?</summary>
+            <p>ရပါတယ်၊ သင့် brand size နဲ့ goal ပေါ်မူတည်ပြီး budget level အလိုက် campaign plan ကို customize ပြုလုပ်ပေးနိုင်ပါတယ်။</p>
+          </details>
+          <details class="faq-item">
+            <summary>ဘယ်လိုဆက်သွယ်ရမလဲ?</summary>
+            <p>Viber (09 262 023 657) သို့မဟုတ် Facebook page Message ကနေ ဆက်သွယ်ပြီး အခမဲ့ consultation စတင်ရယူနိုင်ပါတယ်။</p>
+          </details>
+        </div>
+      </section>
+
       <section class="contact" id="contact">
         <div>
-          <p class="eyebrow">Let growth begin</p>
+          <p class="eyebrow">Let Growth Begin</p>
           <h2>Ready to grow your brand?</h2>
-          <p>BYS Digital Marketing Agency ကို Facebook မှာ message ပို့ပြီး သင့် brand အတွက် campaign စတင်ဆွေးနွေးနိုင်ပါတယ်။</p>
+          <p>BYS Digital Marketing Agency ကို Facebook သို့မဟုတ် Viber မှာ ဆက်သွယ်ပြီး သင့် business အတွက် campaign စတင်ဆွေးနွေးနိုင်ပါတယ်။</p>
+          <div class="contact-links" aria-label="Contact options">
+            <a href="viber://chat?number=%2B959262023657">Viber: 09 262 023 657</a>
+            <a href="tel:+959262023657">Call: +95 9 262 023 657</a>
+          </div>
         </div>
         <a class="button primary" href="https://web.facebook.com/BYSDigitalMarketingAgency" target="_blank" rel="noopener">Message on Facebook</a>
       </section>
@@ -129,8 +350,13 @@
 
     <footer class="footer">
       <span>bysdigitalmarketingagency.com</span>
-      <a href="https://web.facebook.com/BYSDigitalMarketingAgency" target="_blank" rel="noopener">Facebook</a>
+      <a href="viber://chat?number=%2B959262023657">Viber: 09 262 023 657</a>
     </footer>
+
+    <a class="float-cta" href="viber://chat?number=%2B959262023657" aria-label="Chat on Viber">
+      <span>Viber</span>
+    </a>
+    <button class="back-to-top" data-back-to-top aria-label="Back to top">&uarr;</button>
 
     <script src="script.js"></script>
   </body>
